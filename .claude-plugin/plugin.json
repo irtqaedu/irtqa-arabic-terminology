@@ -1,0 +1,9 @@
+{
+  "name": "irtqa-arabic-terminology",
+  "displayName": "Irtqa Arabic Terminology",
+  "version": "1.0.0",
+  "description": "Choose Arabic terms from recognised glossaries instead of guessing: 33 sources (27 Saudi), matched to each field, with honest citation rules. مصطلحات عربية من معاجم معتمدة.",
+  "author": { "name": "Irtqa Educational Association", "url": "https://github.com/irtqaedu" },
+  "license": "MIT",
+  "keywords": ["arabic", "terminology", "translation", "localization", "i18n", "glossary", "saudi-arabia"]
+}
