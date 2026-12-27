@@ -1,6 +1,6 @@
 ---
 name: arabic-terminology
-description: Choose and verify Arabic terms from 33 recognised glossaries (27 Saudi). Use when translating into Arabic, reviewing Arabic UI strings or i18n files, or unifying a term across a document. اختيار المصطلح العربي من المعاجم المعتمدة عند الترجمة إلى العربية أو مراجعتها أو توحيد مصطلح.
+description: Choose and verify Arabic terms using 33 published glossaries and official documents (27 Saudi). Use when translating into Arabic, reviewing Arabic UI strings or i18n files, or unifying a term across a document. اختيار المصطلح العربي من معاجم ووثائق منشورة عند الترجمة إلى العربية أو مراجعتها أو توحيد مصطلح.
 ---
 
 # المصطلح من المعجم لا من الاجتهاد
@@ -12,7 +12,7 @@ Reply in the user's language. The full source list, with Arabic and English name
 2. **ابحث في ملف المصطلحات القائم في المشروع** إن وُجد. فإن خالف المعجم فاعرض الخلاف على المستخدم قبل التغيير، ولا تغيّره بصمت.
 3. **اختر المصدر بحسب المجال** من الجدول أدناه، وابحث بالإنجليزية وبالمقابل العربي المرشَّح.
 4. **إن غاب المصطلح** عن مصدر مجاله، فانتقل إلى بقية المصادر السعودية، ثم إلى المساندة (28–33).
-5. **سجّل المصدر** مع كل مصطلح: اسم المعجم ونص المدخل ورابطه.
+5. **سجّل المصدر** مع كل مصطلح: اسم المعجم العربي ونص المدخل ورابطه. الأسماء الإنجليزية في القائمة قد تكون مترجمة، فلا تقدّمها على أنها عناوين رسمية قبل التحقق.
 
 ## المصدر بحسب المجال
 الأرقام أرقام القائمة، والتوزيع مشتقّ من عناوين المصادر.

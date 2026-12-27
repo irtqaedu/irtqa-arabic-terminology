@@ -1,6 +1,6 @@
 # Irtqa Arabic Terminology — مصطلحات عربية من المعاجم
 
-A skill that helps Claude pick Arabic terms from recognised glossaries instead of guessing. It lists 33 sources (27 of them Saudi), says which ones suit each field, and tells Claude to mark a term as unverified when it has not read the glossary entry.
+A skill that helps Claude pick Arabic terms from published glossaries and official documents instead of guessing. It lists 33 source entries (27 of them Saudi), says which ones suit each field, and tells Claude to mark a term as unverified when it has not read the glossary entry.
 
 ## What it does
 - Points to the right source by field: digital services, data and AI, cybersecurity, law, finance, e-learning, statistics, media and more.
@@ -18,7 +18,7 @@ The plugin is text only. It has no scripts, hooks, MCP servers or credentials, a
 It contains source names and publishers, not glossary content. The publishers listed do not sponsor or endorse this plugin.
 
 ## بالعربية
-مهارة تعين Claude على اختيار المصطلح العربي من معاجم معتمدة بدل الاجتهاد. تضم أسماء 33 مصدرًا، منها 27 سعوديًّا، وتوزيعها على المجالات، وقواعد للترجيح والصدق في النسبة. لا تشغّل برامج، ولا تجمع بيانات، ولا تتضمن محتوى المعاجم. وذكر الجهات لا يعني رعايتها للإضافة أو اعتمادها لها.
+مهارة تعين Claude على اختيار المصطلح العربي من معاجم ووثائق منشورة بدل الاجتهاد. تضم أسماء 33 مصدرًا، منها 27 سعوديًّا، وتوزيعها على المجالات، وقواعد للترجيح والصدق في النسبة. لا تشغّل برامج، ولا تجمع بيانات، ولا تتضمن محتوى المعاجم. وذكر الجهات لا يعني رعايتها للإضافة أو اعتمادها لها.
 
 ## License
 MIT. See `LICENSE`, and `NOTICE` for the source of the list.
