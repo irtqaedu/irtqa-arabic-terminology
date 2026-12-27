@@ -4,7 +4,8 @@ icon, are not covered by the MIT license in LICENSE.
 ---
 
 The Arabic source names and publishers, their grouping and the Siwar column in
-skills/arabic-terminology/references/lexicons.md come from claude-arabic-chrome
+skills/arabic-terminology/references/lexicons.md, and most of the priority order
+in skills/arabic-terminology/SKILL.md, come from claude-arabic-chrome
 (https://github.com/al-ashalash/claude-arabic-chrome), used under this license:
 
 MIT License
