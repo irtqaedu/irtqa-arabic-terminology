@@ -47,5 +47,5 @@
 | 32 | دليل المصطلحات الحاسوبية العربية (الطبعة الأولى) | مجمع اللغة العربية الأردني | Guide to Arabic Computing Terms (First Edition) | Jordan Academy of Arabic | — |
 | 33 | قاعدة مصطلحات الأمم المتحدة (UNTERM) | الأمم المتحدة | United Nations Terminology Database (UNTERM) | United Nations | — |
 
-## النسبة
-الأسماء العربية والجهات من مشروع [`claude-arabic-chrome`](https://github.com/al-ashalash/claude-arabic-chrome) لعبدالسلام الشلاش (رخصة MIT، ونصها في ملف `NOTICE`). وبعض الأسماء الإنجليزية ترجمة للعنوان العربي لا اسم رسمي، فالمعوّل عليه في الاستشهاد هو الاسم العربي.
+## ملاحظة
+بعض الأسماء الإنجليزية ترجمة للعنوان العربي لا اسم رسمي، فالمعوّل عليه في الاستشهاد هو الاسم العربي.
