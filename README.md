@@ -22,5 +22,8 @@ See the [privacy policy](PRIVACY.md).
 ## بالعربية
 مهارة تعين Claude على اختيار المصطلح العربي من معاجم ووثائق منشورة بدل الاجتهاد. تضم أسماء 33 مصدرًا، منها 27 سعوديًّا، وتوزيعها على المجالات، وقواعد للترجيح والصدق في النسبة. لا تشغّل برامج، ولا تجمع بيانات، ولا تتضمن محتوى المعاجم. وذكر الجهات لا يعني رعايتها للإضافة أو اعتمادها لها.
 
+## Author
+Created by SLE for Irtqa Education Association (جمعية ارتقاء التعليمية).
+
 ## License
-MIT. See `LICENSE`, and `NOTICE` for the source of the list.
+MIT. See `LICENSE` and `NOTICE`. The association's name and logo are not covered by the MIT license.
