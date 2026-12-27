@@ -1,9 +1,22 @@
 {
   "name": "irtqa-arabic-terminology",
   "displayName": "Irtqa Arabic Terminology",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Choose Arabic terms from published glossaries and official documents instead of guessing: 33 source entries (27 Saudi), matched to each field, with honest citation rules. مصطلحات عربية من معاجم ووثائق منشورة.",
-  "author": { "name": "Irtqa Educational Association", "url": "https://github.com/irtqaedu" },
+  "author": {
+    "name": "Irtqa Educational Association",
+    "url": "https://github.com/irtqaedu"
+  },
   "license": "MIT",
-  "keywords": ["arabic", "terminology", "translation", "localization", "i18n", "glossary", "saudi-arabia"]
+  "keywords": [
+    "arabic",
+    "terminology",
+    "translation",
+    "localization",
+    "i18n",
+    "glossary",
+    "saudi-arabia"
+  ],
+  "repository": "https://github.com/irtqaedu/irtqa-arabic-terminology",
+  "privacyPolicyUrl": "https://github.com/irtqaedu/irtqa-arabic-terminology/blob/main/PRIVACY.md"
 }

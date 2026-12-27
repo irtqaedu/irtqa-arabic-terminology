@@ -17,6 +17,8 @@ The plugin is text only. It has no scripts, hooks, MCP servers or credentials, a
 
 It contains source names and publishers, not glossary content. The publishers listed do not sponsor or endorse this plugin.
 
+See the [privacy policy](PRIVACY.md).
+
 ## بالعربية
 مهارة تعين Claude على اختيار المصطلح العربي من معاجم ووثائق منشورة بدل الاجتهاد. تضم أسماء 33 مصدرًا، منها 27 سعوديًّا، وتوزيعها على المجالات، وقواعد للترجيح والصدق في النسبة. لا تشغّل برامج، ولا تجمع بيانات، ولا تتضمن محتوى المعاجم. وذكر الجهات لا يعني رعايتها للإضافة أو اعتمادها لها.
 
