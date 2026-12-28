@@ -4,7 +4,7 @@ A skill that helps Claude pick Arabic terms from published glossaries and offici
 
 ## What it does
 - Points to the right source by field: digital services, data and AI, cybersecurity, law, finance, e-learning, statistics, media and more.
-- Ranks the sources within each field, so a conflict between two glossaries has one answer.
+- Ranks the sources within each field, so conflicts between a field's listed sources are settled by rank.
 - States the Siwar platform's data retention and attribution terms.
 - Prefers Saudi sources, then six supporting ones such as UNTERM and WIPO Pearl.
 - Protects keys and placeholders such as `{count}` when editing translation files.
